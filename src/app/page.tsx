@@ -1,6 +1,7 @@
 import Header from "@/src/sections/Header";
 import Hero from "../sections/Hero";
 import FeaturedProjects from "../sections/FeaturedProjects";
+import About from "../sections/About";
 
 export default function Home() {
   return (
@@ -9,6 +10,7 @@ export default function Home() {
       <main>
         <Hero />
         <FeaturedProjects />
+        <About />
       </main>
     </>
   );
