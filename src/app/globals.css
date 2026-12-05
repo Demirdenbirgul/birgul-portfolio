@@ -41,3 +41,31 @@ body {
   box-shadow: 0 20px 60px -12px rgba(139, 92, 246, 0.22);
   transform: translateY(-4px);
 }
+
+
+/* FeaturedProjects Section Start */
+.preview-window {
+  width: 100%;
+  overflow: hidden;
+  background: #101019;
+  color: white;
+}
+
+.preview-topbar {
+  display: flex;
+  height: 30px;
+  align-items: center;
+  gap: 5px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  padding: 0 10px;
+  background: rgba(255, 255, 255, 0.025);
+}
+
+.preview-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.25);
+}
+
+/* FeaturedProjects Section End */
