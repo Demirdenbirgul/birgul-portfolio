@@ -1,3 +1,5 @@
+
+import type { ReactNode } from "react";
 import { Plus_Jakarta_Sans } from "next/font/google";
 import "./globals.css";
 
@@ -7,14 +9,18 @@ const jakarta = Plus_Jakarta_Sans({
 });
 
 export const metadata = {
-  title: "Birgül Demirden | FullStack Developer",
+  title: "Birgül Demirden | Frontend Developer",
   description:
-    "I build modern, user-focused web experiences with React and Next.js.",
+    "React ve Next.js ile modern, kullanıcı odaklı web deneyimleri geliştiriyorum.",
 };
 
-export default function RootLayout({ children }) {
+export default function RootLayout({
+  children,
+}: {
+  children: ReactNode;
+}) {
   return (
-    <html lang="en" className="dark">
+    <html lang="tr" className="dark">
       <body
         className={`${jakarta.className} bg-[#09070F] text-white antialiased selection:bg-[#B175FF]/30 selection:text-white`}
       >
