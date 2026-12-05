@@ -1,25 +1,43 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --bg-primary: #09070f;
+  --bg-card: #120e1c;
+  --border-subtle: rgba(168, 85, 247, 0.16);
+  --accent-purple: #b175ff;
+  --accent-glow: rgba(147, 51, 234, 0.35);
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-archivo);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html {
+  scroll-behavior: smooth;
+  background-color: #09070f;
+  color: #f8fafc;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
+  background-color: #09070f;
+  overflow-x: hidden;
+}
+
+/* Kemerli (Arch) Görsel Çerçevesi */
+.arch-frame {
+  border-radius: 170px 170px 24px 24px;
+}
+
+/* İnce Mor Işıltılı Kart Kenarlığı */
+.glass-card {
+  background: linear-gradient(
+    180deg,
+    rgba(24, 18, 38, 0.72) 0%,
+    rgba(14, 11, 23, 0.88) 100%
+  );
+  border: 1px solid rgba(168, 85, 247, 0.16);
+  box-shadow: 0 20px 50px -15px rgba(0, 0, 0, 0.7);
+  transition: all 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.glass-card:hover {
+  border-color: rgba(177, 117, 255, 0.45);
+  box-shadow: 0 20px 60px -12px rgba(139, 92, 246, 0.22);
+  transform: translateY(-4px);
 }

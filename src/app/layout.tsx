@@ -1,29 +1,22 @@
-import type { Metadata } from "next";
-import { Archivo } from "next/font/google";
+import { Plus_Jakarta_Sans } from "next/font/google";
 import "./globals.css";
 
-const archivo = Archivo({
-  display: "swap",
-  weight: "variable",
+const jakarta = Plus_Jakarta_Sans({
   subsets: ["latin"],
-  variable: "--font-archivo",
+  weight: ["400", "500", "600", "700", "800"],
 });
 
-export const metadata: Metadata = {
-  title: "Minimal Single Pahe Portfolio",
-  description: "Created with Frontend Tribe",
+export const metadata = {
+  title: "Birgül Demirden | FullStack Developer",
+  description:
+    "I build modern, user-focused web experiences with React and Next.js.",
 };
 
-export default function RootLayout({
-  children,
-}: Readonly<{
-  children: React.ReactNode;
-}>) {
+export default function RootLayout({ children }) {
   return (
-    <html lang="tr">
+    <html lang="en" className="dark">
       <body
-        className={`antialiased bg-stone-200 text-stone-900 
-          ${archivo.variable} font-sans`}
+        className={`${jakarta.className} bg-[#09070F] text-white antialiased selection:bg-[#B175FF]/30 selection:text-white`}
       >
         {children}
       </body>
